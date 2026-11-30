@@ -7,36 +7,9 @@ title: "Modul 4 - Listor & Lexikon"
 
 ## Föreläsning
 
-Publiceras när tillfället ägt rum.
-
-<!--
-
 <div class="frame">
-    <embed
-        src="../pdf/2025-listor.pdf"
-        type="application/pdf"
-        frameBorder="0"
-        scrolling="auto"
-        style="width: 100%; height: 55vh;"
-    >
+    <embed src="../pdf/2026-lists.pdf" type="application/pdf" width="100%" height="485px">
 </div>
-
-Inspelad föreläsning (från föregående år).
-
-<div class="video-frame">
-    <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/ts1OZoalLMM?rel=0" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share;"></iframe></div>
-</div>
-
-
-## Föreläsning
-
-<div class="frame">
-    <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.1972%;"><iframe src="https://speakerdeck.com/player/0e9773ea9dd8419a915698bbf3afbca1" style="border: 0; top: 0; left: 0; width: 100%; height: 100%; position: absolute;" allowfullscreen scrolling="no" allow="encrypted-media"></iframe></div>
-</div>
-
-
-
-[Ni kan ladda ner föreläsningen i PDF här](../pdf/2025-listor.pdf)
 
 ## Dagens exempel
 
@@ -103,82 +76,74 @@ for nr in numbers:
 ### En boklista
 
 ```python
-def print_books(books):
-    """Skriver ut en lista med boktitlar
+def print_books(book_list):
+    """
+    Skriver ut en lista bestående av boktitlar
 
     Args:
-        books (str) : En lista med boktitlar
+        book_list (list) : En lista med boktitlar
     """
-    print("Att läsa-lista")
-    print("--------------")
-    for book in books:
+    print("Böcker")
+    print("======")
+    for book in book_list:
         print(f"- {book}")
+    print()
 
-# En lista med 5 st boktitlar
-books = [
-    "Pride and prejudice",
-    "It ends with us",
-    "Jaktsäsong",
-    "Morgon i Jenin",
-    "Divine comedy"
-]
+# Skapar en lista med två boktitlar
+books = ["Sagan om ringen", "Harry Potter"]
 
-# Skriver ut boktitlarna
+# Skriver ut listan på boktitlar
 print_books(books)
 
-# Tar bort den sista boktiteln (Divine comedy) ur listan och sparar i variabeln: last_book
-last_book = books.pop()
+# Lägger till en boktitel i listan
+books.append("Liftarens guide till galaxen")
 
-# Skriver ut vilken bok vi tog bort
-print(f"Vi tog bort {last_book}")
-
-# Skriver ut boktitlarna
+# Skriver ut listan på boktitlar
 print_books(books)
 
-# Skapar boktiteln "If"
-new_book = "If"
+# Frågar användaren efter en boktitel
+new_book = input("Ange en bok: ")
+# Lägger till boktiteln på plats 1 i listan
+books.insert(1, new_book)
 
-# Lägger till boktiteln "If" sist i listan av böcker
-books.append(new_book)
-
-# En loop som frågar användaren om man vill lägga till fler böcker (ända tills man svarar något annat än "ja")
-while input("Vill du lägga till en ny bok? ").lower() == "ja":
-    # Frågar användaren efter en boktitel
-    user_book = input("Ange titel på bok: ")
-    # Lägger till boktiteln sist i listan
-    books.append(user_book)
-
-# Skriver ut boktitlarna
+# Skriver ut listan på boktitlar
 print_books(books)
 
-# Frågar användaren om vilken boktitel vi ska ta bort
-delete_book = input("Vilken bok vill du ta bort? ")
+# Frågar användaren om en boktitel att ta bort från listan
+delete_book_title = input("Ange titel du vill ta bort: ")
 
-# Kontrollerar om boktiteln finns i listan
-if delete_book in books:
-    # Boktiteln finns - tar bort den
-    books.remove(delete_book)
+
+if delete_book_title in books:
+    # Om botiteln finns i listan - ta bort den
+    recent_delete_book = delete_book_title
+    books.remove(delete_book_title)
+    print(f"Boken {recent_delete_book} har tagits bort!")
 else:
-    # Boktiteln finns inte - skriver ut felmeddelande
-    print("Boken du försöker ta bort finns inte i listan")
+    # Om boktiteln inte finns i listan - meddela detta till användaren
+    print("Boken finns inte i listan")
 
-# Sorterar böckerna i alfabetisk ordning
-books.sort()
+# Skriver ut listan på boktitlar
+print_books(books)
 
-# Skriver ut boktitlarna
+# Ta bort och returnera sista boken i listan
+deleted_book = books.pop()
+# Skriv ut vilken bok som togs bort (den som var sist i listan)
+print(f"Boken {deleted_book} har tagit bort!")
+
+# Skriver ut listan på boktitlar
 print_books(books)
 ```
 
 ### Listor & Lexikon
 
 ```python
-'''
+"""
 Ett husdjur har följande:
-    - namn
-    - djur
-    - ålder
-    - färger
-'''
+- Namn
+- Djur
+- Ålder
+- Färger
+"""
 
 def print_pet(pet):
     """Skriver ut ett hurdjur
@@ -190,34 +155,29 @@ def print_pet(pet):
     print("*"*10)
     print(f"Djur: {pet['animal']}")
     print(f"Ålder: {pet['age']}")
-    print(f"Färger: {", ".join(pet['colors'])}")
+    print(f"Färger: {", ".join(pet["colors"])}")
+    print()
 
-
-# Skapar en lista med två husdjur (varje husdjur är ett lexikon)
 pets = [{
-    "name": "Pigge",
-    "animal": "Blåsfisk",
-    "age": 21,
-    "colors": ["grå"]
+    "name": "Malte",
+    "animal": "Hund",
+    "age": 5,
+    "colors": ["Vit"]
 }, {
-    "name": "Tiger",
-    "animal": "Katt",
-    "age": 7,
-    "colors": ["vit", "brun", "svart"]
+    "name": "August",
+    "animal": "Sköldpadda",
+    "age": 18,
+    "colors": ["Grön", "Brun"]
 }]
 
-# Skapar ett tredje husdjur
-pet = {}
-pet["name"] = "Malte"
-pet["animal"] = "Hund"
-pet["age"] = 3
-pet["colors"] = ["vit", "svart"]
+pets.append({
+    "name": "Taipei",
+    "animal": "Katt",
+    "age": 7,
+    "colors": ["Gul", "Brun"]
+})
 
-# Lägger till husdjuret sist i listan
-pets.append(pet)
 
-# Skriver ut husdjuren
-for p in pets:
-    print_pet(p)
+for pet in pets:
+    print_pet(pet)
 ```
--->

@@ -9,15 +9,11 @@ title: "Modul 4 - Listor & Lexikon"
 
 Publiceras när tillfället ägt rum.
 
-<!--
-
 Inga presentationsslides finns från föreläsningen - se bilder och kod nedan.
 
 ![Idle](../images/table.jpg)
 
 ![Idle](../images/bus-2025.jpg)
-
-<!--
 
 Inspelad föreläsning (från tidigare år).
 
@@ -25,26 +21,18 @@ Inspelad föreläsning (från tidigare år).
     <div style="left: 0; width: 100%; height: 0; position: relative; padding-bottom: 56.25%;"><iframe src="https://www.youtube.com/embed/fTdLe3XKbQw?rel=0" style="top: 0; left: 0; width: 100%; height: 100%; position: absolute; border: 0;" allowfullscreen scrolling="no" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"></iframe></div>
 </div>
 
-
 ### Nästlade listor som tabeller
 
 ```python
 movies = [
-    ["Star Wars", 1977, "George Lucas"],
-    ["Pulp fiction", 1994, "Quentin Tarantino"],
-    ["Alien", 1979, "Ridly Scott"]
+    ["Star Wars", "Sci-fi", 1977],
+    ["Inception", "Drama", 2010],
+    ["Lejonkungen", "Barnfilm", 1994]
 ]
 
-
-headings = ["Film", "År", "Regissör"]
-for heading in headings:
-    print(f"{heading : <20}", end="")
-print("\n------------------------------------")
-
-for row in movies:
-    for column in row:
-        print(f"{column : <20}", end="")
-    print("")
+for movie in movies:
+    print(f"{movie[0] :<12} | ({movie[2]}) |")
+    print("-"*30)
 ```
 
 ### Bussprogram
@@ -53,24 +41,22 @@ for row in movies:
 def main():
     """Huvudfunktionen i programmet som ägen bussen och sköter menyn"""
     bus = [
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None],
-        [None, None, None, None]
+        ["Anton", False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, False, False],
+        [False, False, "Johan", False],
+        [False, False, False, False]
     ]
 
     user_choice = False
@@ -100,7 +86,7 @@ def view_booking(bus):
     print("*"*25)
     row = get_row(bus)
     seat = get_seat(bus)
-    if bus[row][seat] == None:
+    if bus[row][seat] == False:
         print("Ingen har bokat sätet")
     else:
         print(f"Sätet är bokat av: {bus[row][seat]}")
@@ -117,7 +103,7 @@ def book(bus):
         name = input("Namn: ")
         row = get_row(bus)
         col = get_seat(bus)
-        if bus[row][col] == None:
+        if bus[row][col] == False:
             bus[row][col] = name
             break
         else:
@@ -133,8 +119,8 @@ def un_book(bus):
     print("*"*25)
     row = get_row(bus)
     col = get_seat(bus)
-    if bus[row][col] != None:
-        bus[row][col] = None
+    if bus[row][col] != False:
+        bus[row][col] = False
         print("Platsen är nu avbokad")
     else:
         print("Platsen är inte bokad, går inte att avboka")
@@ -205,7 +191,7 @@ def print_bus(bus):
     for i, row in enumerate(bus, start=1):
         print(f"{i:<2}: ", end="")
         for seat in row:
-            if seat == None:
+            if seat == False:
                 print(" - ", end="")
             else:
                 print(" x ", end="")
@@ -213,4 +199,3 @@ def print_bus(bus):
 
 main()
 ```
--->

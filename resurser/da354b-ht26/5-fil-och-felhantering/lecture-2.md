@@ -5,6 +5,10 @@ title: "Modul 5 - Fil- och felhantering i Python"
 
 # Modul 5 - Fil- och felhantering i Python
 
+Publiceras när tillfället ägt rum.
+
+<!--
+
 Dagens föreläsning hade ingen presentation. Se bild och kod nedan.
 
 ![Bild på tabeller](../images/20251209_145937.jpg)
@@ -22,7 +26,7 @@ Dagens föreläsning hade ingen presentation. Se bild och kod nedan.
 ---
 
 ![Bild på tabeller](../images/DA354A-tabell-produkter.png)
--->
+
 
 ---
 

@@ -64,7 +64,7 @@ För att uppnå godkänt behöver programmet uppfylla uppgiftsbeskrivningen, var
 - Ni ska använda er av `try` och `except` för filhantering, t.ex. om filen inte skulle finnas, eller innehåller fel struktur ska lämpligt felmeddelande visas (och programmet ska inte krascha). Ni får gärna använda felhantering vid andra ställen som ni anser lämpliga.
 - Filens innehåll ska:
   - följa angiven struktur (som beskrivs i uppgiftsbeskrivningen)
-  - sparas i formatet `CSV` (alternativt vara kompatibel med `pickle` eller `json`)
+  - sparas i formatet `CSV`
 - Även kvalitén på er kod kommer att bedömas.
 - **Godkänd muntlig presentation och diskussion av uppgiften**
 
@@ -105,6 +105,6 @@ För VG:
 
 ### Redovisning
 
-Redovisas genom att ladda upp programmets källkod på Canvas, samt muntlig redovisning den _2025-12-19_ (bokning sker via Canvas).
+Redovisas genom att ladda upp programmets källkod på Canvas, samt muntlig redovisning den _2026-12-18_ (bokning sker via Canvas).
 
-Inlämningsuppgifter rättas varje vecka, med onsdag som rullande deadline. Kursens tempo på en modul per vecka. Deadline för modul 5: senast onsdag: _2025-12-17_.
+Inlämningsuppgifter rättas varje vecka, med onsdag som rullande deadline. Kursens tempo på en modul per vecka. Deadline för modul 5: senast onsdag: _2026-12-16_.

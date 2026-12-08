@@ -7,13 +7,9 @@ title: "Modul 5 - Fil- och felhantering i Python"
 
 Publiceras när tillfället ägt rum.
 
-<!--
-
 Dagens föreläsning hade ingen presentation. Se bild och kod nedan.
 
-![Bild på tabeller](../images/20251209_145937.jpg)
-
-**OBS - dagens tillfälle spelades inte in**, detta då det var mycket ritande på tavlan och det var svårt att spela in det på ett bra och pedagogiskt sätt. Istället lägger jag upp extratillfället från förra året, där vi går igenom samma principer som vi gjorde på plats idag.
+![Bild på tabeller](../images/table-26-1.png)
 
 <!--
 ## Föreläsning - Extra
@@ -27,6 +23,7 @@ Dagens föreläsning hade ingen presentation. Se bild och kod nedan.
 
 ![Bild på tabeller](../images/DA354A-tabell-produkter.png)
 
+-->
 
 ---
 
@@ -161,7 +158,7 @@ def print_products(list_of_products, heading):
 
 def print_menu():
     """Skriver ut programmets meny"""
-    print("\nMeny")
+    header("Meny")
     print("*"*25)
     print("1) Visa produkter")
     print("2) Lägg till en produkt")
@@ -176,15 +173,15 @@ def read_products_from_file(file_name):
     [
         [
             "1",
-            "iPhone 17",
+            "iPhone 18",
             "Apple",
-            "16000"
+            "18000"
         ],
         [
             "2",
-            "Pixel 10",
+            "Pixel 11",
             "Google",
-            "9900"
+            "12000"
         ]
     ]
 
@@ -218,11 +215,11 @@ main()
 #### products.csv
 
 ```
-1;iPhone17;Apple;16000
-2;Pixel 10;Google;9900
-3;iPad Pro;Apple;12000
-5;Robotdamsugare;iRobot;7000
-6;Tvättmaskin;Bosch;15000
+1;iPhone 18;Apple;18000
+3;A52S;Samsung;3500
+4;Telefonboken;Staten;1
+5;MacBook;Apple;14000
+6;Pixel 11;Google;12000
 
 ```
 

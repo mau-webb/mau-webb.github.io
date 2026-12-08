@@ -7,7 +7,9 @@ title: "Modul 5 - Fil- och felhantering i Python"
 
 ## Föreläsning
 
-Publiceras när tillfället ägt rum.
+<div class="frame">
+    <embed src="../pdf/2026-lecture.pdf" type="application/pdf" width="100%" height="485px">
+</div>
 
 <!--
 
@@ -40,6 +42,7 @@ Publiceras när tillfället ägt rum.
 </div>
 
 
+-->
 
 ---
 

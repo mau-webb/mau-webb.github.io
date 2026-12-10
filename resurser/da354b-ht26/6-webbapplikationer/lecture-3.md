@@ -7,6 +7,10 @@ title: "Modul 6 - Webbapplikationer"
 
 ## Föreläsning - Önskelista
 
+Publiceras när tillfället varit
+
+<!--
+
 ### Video från tidigare kursversioner
 
 <div class="video-frame">
@@ -215,3 +219,4 @@ run(host="127.0.0.1", port=8080, reloader=True)
   }
 ]
 ```
+-->
